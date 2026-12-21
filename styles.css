@@ -48,3 +48,84 @@ margin-top: 1.25rem;
 }
 .filter-btn {
 background: transparent;
+.filter-btn {
+  background: transparent;
+  color: #a1a1aa;
+  border: 1px solid #2e2e33;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #f4f4f5;
+  color: #0e0e10;
+  border-color: #f4f4f5;
+}
+
+.gallery {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.photo-card {
+  background: #16161a;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card figcaption {
+  padding: 0.75rem 0.9rem;
+  font-size: 0.9rem;
+  color: #e4e4e7;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  display: none;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.9);
+  padding: 1.5rem;
+  z-index: 1000;
+}
+
+.lightbox.open,
+.lightbox[aria-hidden="false"] {
+  display: grid;
+}
+
+.lightbox img {
+  max-width: 92vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1.25rem;
+  background: #1f1f24;
+  color: #fff;
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
