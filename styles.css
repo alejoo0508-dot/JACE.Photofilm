@@ -1,1 +1,50 @@
-* { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: system-ui, -apple-system, sans-serif; background-color: #0e0e10; color: #f4f4f5; line-height: 1.5; padding: 1.5rem 1rem 3rem; } .header { max-width: 1000px; margin: 0 auto 2rem; text-align: center; } .header h1 { font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; } .header p { color: #a1a1aa; margin-top: 0.3rem; font-size: 0.95rem; } .ig-link { display: inline-block; margin-top: 0.85rem; padding: 0.45rem 1rem; border-radius: 999px; background: #27272a; color: #f4f4f5; text-decoration: none; font-size: 0.85rem; transition: background 0.2s; } .ig-link:hover { background: #3f3f46; } .filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; } .filter-btn { background: transparent;
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+font-family: system-ui, -apple-system, sans-serif;
+background-color: #0e0e10;
+color: #f4f4f5;
+line-height: 1.5;
+padding: 1.5rem 1rem 3rem;
+}
+.header {
+max-width: 1000px;
+margin: 0 auto 2rem;
+text-align: center;
+}
+.header h1 {
+font-size: 1.75rem;
+font-weight: 600;
+letter-spacing: -0.02em;
+}
+.header p {
+color: #a1a1aa;
+margin-top: 0.3rem;
+font-size: 0.95rem;
+}
+.ig-link {
+display: inline-block;
+margin-top: 0.85rem;
+padding: 0.45rem 1rem;
+border-radius: 999px;
+background: #27272a;
+color: #f4f4f5;
+text-decoration: none;
+font-size: 0.85rem;
+transition: background 0.2s;
+}
+.ig-link:hover {
+background: #3f3f46;
+}
+.filters {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin-top: 1.25rem;
+}
+.filter-btn {
+background: transparent;
