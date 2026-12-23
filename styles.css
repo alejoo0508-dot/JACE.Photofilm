@@ -1,94 +1,111 @@
 * {
-box-sizing: border-box;
-margin: 0;
-padding: 0;
-}
-body {
-font-family: system-ui, -apple-system, sans-serif;
-background-color: #0e0e10;
-color: #f4f4f5;
-line-height: 1.5;
-padding: 1.5rem 1rem 3rem;
-}
-.header {
-max-width: 1000px;
-margin: 0 auto 2rem;
-text-align: center;
-}
-.header h1 {
-font-size: 1.75rem;
-font-weight: 600;
-letter-spacing: -0.02em;
-}
-.header p {
-color: #a1a1aa;
-margin-top: 0.3rem;
-font-size: 0.95rem;
-}
-.ig-link {
-display: inline-block;
-margin-top: 0.85rem;
-padding: 0.45rem 1rem;
-border-radius: 999px;
-background: #27272a;
-color: #f4f4f5;
-text-decoration: none;
-font-size: 0.85rem;
-transition: background 0.2s;
-}
-.ig-link:hover {
-background: #3f3f46;
-}
-.filters {
-display: flex;
-justify-content: center;
-flex-wrap: wrap;
-gap: 0.5rem;
-margin-top: 1.25rem;
-}
-.filter-btn {
-  background: transparent;
-  color: #a1a1aa;
-  border: 1px solid #2e2e33;
-  padding: 0.4rem 0.9rem;
-  border-radius: 999px;
-  cursor: pointer;
-  font-size: 0.85rem;
+  box-sizing: border-box;
 }
 
-.filter-btn.active,
-.filter-btn:hover {
-  background: #f4f4f5;
-  color: #0e0e10;
-  border-color: #f4f4f5;
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0e1013;
+  color: #f3f4f6;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 1rem;
+}
+
+.header img.hero-banner {
+  display: block;
+  width: min(100%, 960px);
+  height: 220px;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 0 auto 0.25rem;
+}
+
+.header h1,
+.site-title {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+}
+
+.header p,
+.site-subtitle {
+  margin: 0;
+  max-width: 58ch;
+  color: #c7ccd4;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.ig-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.25rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  background: #1f2329;
+  color: #f3f4f6;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.ig-link:hover {
+  background: #2b313a;
+  border-color: rgba(255, 255, 255, 0.28);
 }
 
 .gallery {
-  max-width: 1100px;
-  margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 1.25rem;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 1rem 1rem 3rem;
 }
 
 .photo-card {
-  background: #16161a;
-  border-radius: 12px;
+  margin: 0;
+  background: #171a1f;
+  border-radius: 14px;
   overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.22);
 }
 
 .photo-card img {
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  display: block;
 }
 
 .photo-card figcaption {
-  padding: 0.75rem 0.9rem;
-  font-size: 0.9rem;
-  color: #e4e4e7;
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+  color: #e5e7eb;
 }
 
 .lightbox {
@@ -96,9 +113,9 @@ margin-top: 1.25rem;
   inset: 0;
   display: none;
   place-items: center;
-  background: rgba(0, 0, 0, 0.9);
   padding: 1.5rem;
-  z-index: 1000;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 999;
 }
 
 .lightbox.open,
@@ -107,33 +124,26 @@ margin-top: 1.25rem;
 }
 
 .lightbox img {
+  display: block;
   max-width: 92vw;
-  max-height: 85vh;
+  max-height: 82vh;
+  width: auto;
+  height: auto;
   object-fit: contain;
-  border-radius: 8px;
+  border-radius: 12px;
 }
 
 .lightbox-close {
   position: fixed;
   top: 1rem;
   right: 1.25rem;
-  background: #1f1f24;
-  color: #fff;
-  border: none;
   width: 42px;
   height: 42px;
   border-radius: 999px;
+  border: none;
+  background: #1f1f24;
+  color: #ffffff;
   font-size: 1.5rem;
   line-height: 1;
   cursor: pointer;
-}
-
-.header img.hero-banner {
-  display: block;
-  width: min(100%, 960px);
-  height: 220px !important;
-  max-height: 220px !important;
-  object-fit: cover;
-  border-radius: 16px;
-  margin: 0 auto 1rem;
 }
