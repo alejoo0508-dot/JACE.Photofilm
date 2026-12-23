@@ -127,4 +127,12 @@ margin-top: 1.25rem;
   line-height: 1;
   cursor: pointer;
 }
-
+.hero-banner {
+  display: block;
+  width: min(100%, 960px);
+  height: 220px;
+  max-height: 28vh;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 0 auto 1rem;
+}
