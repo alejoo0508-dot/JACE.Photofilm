@@ -1,48 +1,71 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Galería de JACE.Photofilm</title>
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JACE.Photofilm — Archivo Visual</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<header class="header">
-<h1>JACE.Photofilm — Archivo Visual</h1>
-<p>Fotos cotidianas, luz y momentos.</p>
-<a class="ig-link" href="https://www.instagram.com/jace.photofilm?knvt=ZGloZmVhZzd6YzY5" target="_blank"
-rel="noopener">
-Volver a Instagram
-</a>
-<nav class="filters" aria-label="Filtrar fotos">
-<button class="filter-btn active" data-filter="todas">Todas</button>
-<button class="filter-btn" data-filter="cotidiano">Cotidiano</button>
-<button class="filter-btn" data-filter="paisajes">Paisajes</button>
-<button class="filter-btn" data-filter="detalles">Detalles</button>
-</nav>
-</header>
-<main class="gallery" id="gallery">
-<figure class="photo-card" data-category="cotidiano">
-<img src="fotos/01-ejemplo.jpg.JPG" alt="Café de la mañana junto a la ventana"
-loading="lazy" />
-<figcaption>Mañana tranquila · Diciembre 2026</figcaption>
-</figure>
-<figure class="photo-card" data-category="paisajes">
-<img src="fotos/01-ejemplo.jpg.JPG" alt="Atardecer sobre las montañas" loading="lazy" />
-<figcaption>Última luz del día</figcaption>
-</figure>
-<figure class="photo-card" data-category="detalles">
-<img src="fotos/01-ejemplo.jpg.JPG" alt="Sombra de hojas sobre la pared" loading="lazy"
-/>
-<figcaption>Sombras de la tarde</figcaption>
-</figure>
-</main>
-<!-- Vista ampliada (Lightbox) -->
-<div class="lightbox" id="lightbox" aria-hidden="true">
-<button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
-<img id="lightboxImg" src="" alt="" />
-<p id="lightboxCaption"></p>
-</div>
-<script src="script.js"></script>
+  <header class="header">
+    <h1>JACE.Photofilm — Archivo Visual</h1>
+    <p>Fotos cotidianas, luz y momentos.</p>
+    <a class="ig-link" href="https://www.instagram.com/jace.photofilm?knvt=ZGloZmVhZzd6YzY5" target="_blank" rel="noopener">
+      Volver a Instagram
+    </a>
+  </header>
+
+  <main class="gallery" id="gallery">
+    <figure class="photo-card">
+      <img src="fotos/01-ejemplo.jpg.JPG" alt="Atardecer sobre las montañas" loading="lazy" />
+      <figcaption>Última luz del día</figcaption>
+    </figure>
+    
+<figure class="photo-card">
+    <img src="fotos/02-avez.jpg" alt="Aves en campo" loading="lazy" />
+    <figcaption>Aves</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/03-paisaje.jpg" alt="Paisaje 03" loading="lazy" />
+    <figcaption>Paisaje 03</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/04-paisaje.jpg" alt="Paisaje 04" loading="lazy" />
+    <figcaption>Paisaje 04</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/05-paisaje.jpg" alt="Paisaje 05" loading="lazy" />
+    <figcaption>Paisaje 05</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/06b-paisaje.jpg" alt="Paisaje 06 · Toma alterna" loading="lazy" />
+    <figcaption>Paisaje 06 · Toma alterna</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/06-paisaje.jpg" alt="Paisaje 06" loading="lazy" />
+    <figcaption>Paisaje 06</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/07-paisaje.jpg" alt="Paisaje 07" loading="lazy" />
+    <figcaption>Paisaje 07</figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <img src="fotos/08-paisaje.jpg" alt="Paisaje 08" loading="lazy" />
+    <figcaption>Paisaje 08</figcaption>
+  </figure>
+    </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
