@@ -127,6 +127,7 @@ margin-top: 1.25rem;
   line-height: 1;
   cursor: pointer;
 }
+
 .hero-banner {
   display: block;
   width: min(100%, 960px);
